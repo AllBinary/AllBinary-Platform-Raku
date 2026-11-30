@@ -1,0 +1,259 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameSoundsJavaLibraryRaku</artifactId>
+    <packaging>jar</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameSoundsJavaLibraryRaku</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <properties>
+        <cygwin.home>G:/cygwin64</cygwin.home>
+        <!-- Rakudo Star (Raku 6.d) console executable -->
+        <raku.executable>W:/rakudo/bin/raku.exe</raku.executable>
+        <!-- Set to false to continue the Maven build when the generated Raku does not pass jcheck.raku -->
+        <raku.fail.on.error>true</raku.fail.on.error>
+        <raku.dependency.directory>${project.build.directory}/raku-dependencies/META-INF/raku/lib</raku.dependency.directory>
+        <!-- Hand written runtime for generated Raku code such as java::util::Vector, with jcheck/jcheck.raku -->
+        <raku.runtime.directory>G:/mnt/bc/mydev/workraku/j2me/J2SEForRakuLibraryRakuM/src/main/java</raku.runtime.directory>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LoggingJ2MEAllRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasicPlayerJavaLibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>SoundJ2MELibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+        
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-for-polyglotRaku</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!--
+        Public microemu
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-for-polyglotRaku</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        Custom microemu
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-for-polyglotRaku</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        -->
+    </dependencies>
+
+
+
+    <build>
+
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.8.1</version>
+                <executions>
+                    <execution>
+                        <id>unpack-raku-dependencies</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>unpack-dependencies</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>runtime</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <includes>META-INF/raku/**</includes>
+                            <outputDirectory>${project.build.directory}/raku-dependencies</outputDirectory>
+                            <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>compile-raku-sources</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>${cygwin.home}/bin/bash.exe</executable>
+                            <arguments>
+                                <argument>${project.basedir}/build-cygwin.sh</argument>
+                                <argument>${project.basedir}/src/main/java</argument>
+                                <argument>${project.build.outputDirectory}/META-INF/raku/lib</argument>
+                                <argument>${project.build.directory}/raku-dependency-lib</argument>
+                                <argument>${raku.executable}</argument>
+                                <argument>${raku.fail.on.error}</argument>
+                                <!-- Sources of the dependency closure since Maven does not unpack the optional dependencies of dependencies. Written by PerlPomUpdater (copied by RakuPomsFromPerlCopier). -->
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/hardware/BaseSystemJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/games/GameConfigurationJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/hardware/BaseOperatingSystemJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/hardware/BaseHardwareJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/hardware/NoHardwareJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/cache/BaseCacheJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/J2MEForJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/J2SEExceptionLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/graphics/geography/map/GraphBaseJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/statistics/ApplicationStatisticsJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/lib/TrigBaseLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/licensing/ClientInfoBaseJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/NullJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/graphics/opengl/OpenGLNoneJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/input/platform/me/TouchJ2MENoneJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/games/GameConfigurationJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/hardware/NoSystemJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/EventJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/statistics/ApplicationStatisticsJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/graphics/opengl/OpenGLESBaseJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/TempJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/LogJ2SEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/AllBinaryJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/J2MEColorJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/logic/BasePreloaderJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/games/ScreenCaptureJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/graphics/NullCustomUIPreJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/J2SEForJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/games/PreGameJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyraku/embedded/j2me/microemulator/2_0_4/microemu-cldcRaku/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/ThreadLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/logging/LoggingJ2MEExceptionRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/allbinary_src_designpatterns_srcRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/ThreadJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/ProgressJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/lib/BaseMathLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/LogNoPlatformJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyraku/embedded/j2me/microemulator/2_0_4/microemu-midpRaku/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/sound/NoPlayerJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/lib/BasicMathLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/time/TimeJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/J2MEExceptionLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/CommonJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/LogRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/TempBaseJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyraku/embedded/j2me/microemulator/2_0_4/microemu-extensions/microemu-jsr-135Raku/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/sound/NotDeviceSpecificNoMediaMIDP1LibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/J2MEUtilJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/sound/SoundJ2MELibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/media/sound/BasicPlayerJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/LogJ2MEJavaLibraryRakuM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingraku/j2me/logging/LoggingJ2MEAllRakuM/src/main/java</argument>
+                                <argument>${raku.dependency.directory}</argument>
+                                <argument>${raku.runtime.directory}</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.1</version>
+                <executions>
+                    <execution>
+                        <id>attach-sources</id>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+        </plugins>
+        
+    </build>
+
+</project>
+
+

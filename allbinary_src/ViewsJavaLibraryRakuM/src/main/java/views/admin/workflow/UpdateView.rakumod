@@ -1,0 +1,78 @@
+# Generated Code Do Not Modify
+# package views.admin.workflow
+use v6.d;
+need JR;
+need java::lang::Object;
+need views::admin::workflow::WorkFlowView;
+need org::allbinary::logic::control::validate::ValidationComponentInterface;
+my $jci_UpdateView;
+
+class views::admin::workflow::UpdateView is views::admin::workflow::WorkFlowView does org::allbinary::logic::control::validate::ValidationComponentInterface {
+    has $.jf_logUtil is rw = Any;
+
+    submethod TWEAK() { $jci_UpdateView or views::admin::workflow::UpdateView.jclinit; }
+
+    method jclinit() {
+        return if $jci_UpdateView;
+        $jci_UpdateView = True;
+        views::admin::workflow::WorkFlowView.jclinit;
+    }
+
+    method initFields_UpdateView() {
+        $!jf_logUtil = JR.c('org::allbinary::logic::communication::log::LogUtil').getInstance_0();
+        self;
+    }
+    method jinit_UpdateView_1($transformInfoInterface is copy) {
+        self.jinit_WorkFlowView_1($transformInfoInterface);
+        self.initFields_UpdateView();
+        self;
+    }
+    method isValid_0() {
+        {
+            return True;
+            CATCH { default {
+                my $jcaughtN70157 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN70157, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN70157;
+            if (JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypes').jsget_LOGGING.contains_1(JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypeFactory').getInstance_0().jf_VIEWERROR)) {
+                $!jf_logUtil.put_4('Failed to validate', self, self.jf_commonStrings.jf_IS_VALID, $e);
+            }
+            return False;
+                } else {
+                    JR.throw($jcaughtN70157);
+                }
+            } }
+        }
+    }
+    method validationInfo_0() {
+        {
+            my $stringBuffer = JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0();
+            return $stringBuffer.toString_0();
+            CATCH { default {
+                my $jcaughtN70395 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN70395, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN70395;
+            if (JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypes').jsget_LOGGING.contains_1(JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypeFactory').getInstance_0().jf_VIEWERROR)) {
+                $!jf_logUtil.put_4('Failed to generate validation error info', self, 'validationInfo()', $e);
+            }
+            return 'Error Getting Validation Info';
+                } else {
+                    JR.throw($jcaughtN70395);
+                }
+            } }
+        }
+    }
+    method toValidationInfoDoc_0() {
+        return Any;
+    }
+    method toValidationInfoNode_1($document is copy) {
+        return Any;
+    }
+    method getTransformInfoInterface_0() {
+        return self.views::admin::workflow::WorkFlowView::getTransformInfoInterface_0();
+    }
+}
+
+
+JR.register('views::admin::workflow::UpdateView', views::admin::workflow::UpdateView);
+

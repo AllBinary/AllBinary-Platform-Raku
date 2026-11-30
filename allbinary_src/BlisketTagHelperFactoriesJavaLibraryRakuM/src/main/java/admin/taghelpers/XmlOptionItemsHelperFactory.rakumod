@@ -1,0 +1,50 @@
+# Generated Code Do Not Modify
+# package admin.taghelpers
+use v6.d;
+need JR;
+need java::lang::Object;
+need admin::taghelpers::TagHelperFactory;
+my $jci_XmlOptionItemsHelperFactory;
+
+class admin::taghelpers::XmlOptionItemsHelperFactory is admin::taghelpers::TagHelperFactory {
+    has $.jf_logUtil is rw = Any;
+
+    submethod TWEAK() { $jci_XmlOptionItemsHelperFactory or admin::taghelpers::XmlOptionItemsHelperFactory.jclinit; }
+
+    method jclinit() {
+        return if $jci_XmlOptionItemsHelperFactory;
+        $jci_XmlOptionItemsHelperFactory = True;
+        admin::taghelpers::TagHelperFactory.jclinit;
+    }
+
+    method initFields_XmlOptionItemsHelperFactory() {
+        $!jf_logUtil = JR.c('org::allbinary::logic::communication::log::LogUtil').getInstance_0();
+        self;
+    }
+    method jinit_XmlOptionItemsHelperFactory_0() {
+        self.jinit_TagHelperFactory_0();
+        self.initFields_XmlOptionItemsHelperFactory();
+        self;
+    }
+    method getInstance_2($hashMap is copy, $pageContext is copy) {
+        {
+            return JR.c('admin::taghelpers::XmlOptionItemsHelper').new.jinit_XmlOptionItemsHelper_2($hashMap, $pageContext);
+            CATCH { default {
+                my $jcaughtN68547 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN68547, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN68547;
+            if (JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypes').jsget_LOGGING.contains_1(JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypeFactory').getInstance_0().jf_TAGHELPERFACTORYERROR)) {
+                $!jf_logUtil.put_4(self.jf_commonStrings.jf_EXCEPTION, self, self.jf_commonStrings.jf_GET_INSTANCE, $e);
+            }
+            return Any;
+                } else {
+                    JR.throw($jcaughtN68547);
+                }
+            } }
+        }
+    }
+}
+
+
+JR.register('admin::taghelpers::XmlOptionItemsHelperFactory', admin::taghelpers::XmlOptionItemsHelperFactory);
+

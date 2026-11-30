@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPRaku</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPRaku</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryRakuM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryRakuM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryRakuM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryRakuM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryRakuM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryRakuM</module>-->
+        <module>../j2me/PCResourceLibraryRakuM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryRakuM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryRakuM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryRakuM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryRakuM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryRakuM</module>
+        -->
+    </modules>
+
+</project>
+

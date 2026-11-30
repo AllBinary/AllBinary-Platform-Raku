@@ -1,0 +1,143 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMRaku</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMRaku</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryRakuM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryRakuM</module>
+
+        <module>../../../physics/MovementJavaLibraryRakuM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryRakuM</module>
+        <module>../../games/PickupGameJavaLibraryRakuM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryRakuM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryRakuM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryRakuM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryRakuM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryRakuM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryRakuM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryRakuM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryRakuM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryRakuM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryRakuM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryRakuM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryRakuM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryRakuM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryRakuM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryRakuM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryRakuM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryRakuM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryRakuM</module>
+        <module>../../games/CollisionLibraryRakuM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryRakuM</module>
+
+        <module>../../games/PickupLayerJavaLibraryRakuM</module>
+
+        <module>../../games/DamageGameJavaLibraryRakuM</module>
+        <module>../../games/DropJavaLibraryRakuM</module>
+        <module>../../games/WeaponLayerJavaLibraryRakuM</module>
+
+        <module>../../games/CombatGameJavaLibraryRakuM</module>
+        <module>../../games/LifeJavaLibraryRakuM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryRakuM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryRakuM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryRakuM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryRakuM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryRakuM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryRakuM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryRakuM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryRakuM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../work/j2me/games/strategy/rts/RTSGameJavaLibraryP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryRakuP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryRakuM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryRakuM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryRakuM</module>
+
+        <module>../../input/TrackingEventJavaLibraryRakuM</module>
+        <module>../../../game/behavior/BehaviorLibraryRakuP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryRakuP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryRakuM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryRakuM</module>
+        <module>../../input/AllBinaryMagneticFieldSensorJavaLibraryRakuM</module>
+        <module>../../android/VirtualKeyboardJavaLibraryRakuM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+</project>
+

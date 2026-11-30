@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMRaku</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMRaku</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryRakuM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryRakuM</module>
+        <!--
+        <module>../../../../working_thirdparty/security/BouncyCastleDESJavaLibraryRakuM</module>
+        <module>../../../../working_thirdparty/communication/XmlRpc/XmlRpcJavaLibraryRakuM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryRakuM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryRakuM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryRakuM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryRakuM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryRakuM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryRakuM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryRakuM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryRakuM</module>
+
+        <module>../../DebugJavaLibraryRakuM</module>             
+        <module>../../ResourceLibraryRakuM</module>
+        <module>../../ResourceJ2MEJavaLibraryRakuM</module>
+        <!--<module>../../AndroidResourceLibraryRakuM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryRakuM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryRakuM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryRakuM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryRakuM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryRakuM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryRakuM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryRakuM</module>
+
+        <module>../../games/GameInputLibraryRakuM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryRakuM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryRakuM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryRakuM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryRakuM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryRakuM</module>   
+        <module>../../games/GameConfigurationJavaLibraryRakuM</module>
+
+        <module>../../games/GameIntermissionLibraryRakuM</module>
+
+        <module>../../GroupLibraryRakuM</module>
+
+        <module>../../input/NoSensorJavaLibraryRakuM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryRakuM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryRakuM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryRakuM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryRakuM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryRakuM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryRakuM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryRakuM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryRakuM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryRakuM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryRakuM</module>
+        <module>../../input/MotionGestureJavaLibraryRakuM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryRakuM</module>
+
+        <module>../../games/GameInputPersistanceLibraryRakuM</module>
+        <module>../../games/GameInputNoPersistanceLibraryRakuM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryRakuM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryRakuM</module>
+        <module>../../input/NoGyroSensorJavaLibraryRakuM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryRakuM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryRakuM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryRakuM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryRakuM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryRakuM</module>
+        <module>../../media/sound/SoundJ2MELibraryRakuM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryRakuM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryRakuM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryRakuM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryRakuM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryRakuM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryRakuM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryRakuM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryRakuM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryRakuM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryRakuM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryRakuM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryRakuM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryRakuM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryRakuM</module>
+        <module>../../games/GameResourceJavaLibraryRakuM</module>
+        <module>../../games/GameSoundsJavaLibraryRakuM</module>
+
+        <module>../../input/TouchInputLibraryRakuP</module>
+
+        <module>../../media/MediaDataRakuM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryRakuM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryRakuM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryRakuM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryRakuM</module>
+
+        <module>../../FullScreenNoneJavaLibraryRakuM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryRakuM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryRakuM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryRakuM</module>
+
+        <module>../../lib/TrigJ2MELibraryRakuM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryRakuM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryRakuM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryRakuM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryRakuM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryRakuM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryRakuM</module>
+
+        <module>../GameNotificationJavaLibraryRakuM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryRakuM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryRakuM</module>
+        <module>../SWTJavaLibraryRakuM</module>
+        <module>../GameJ2MELibraryRakuM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPORakuM</module>
+        -->
+    
+    </modules>
+
+</project>
+

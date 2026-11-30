@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMRaku</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMRaku</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryRakuM</module>
+        <module>../TempBaseJavaLibraryRakuM</module>
+        
+        <module>../../allbinary_src/LogRakuM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcRakuM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryRakuM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryRakuM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryRakuM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryRakuM</module>
+
+        <module>../ExceptionHTMLJavaLibraryRakuM</module>
+        <module>../J2MEExceptionLibraryRakuM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryRakuM</module>
+        <module>../J2MEUtilJavaLibraryRakuM</module>
+        <module>../J2MEColorJavaLibraryRakuM</module>
+        <module>../EventJ2MELibraryRakuM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryRakuM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryRakuM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryRakuM</module>
+<!--        <module>../../allbinary_src/LogAndroidJavaLibraryRakuM</module>-->
+        <module>../logging/LoggingNoneRakuM</module>
+        <module>../logging/LoggingJ2MEAllRakuM</module>
+        <module>../logging/LoggingJ2MEExceptionRakuM</module>
+        <!--<module>../logging/LoggingAndroidAllRakuM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionRakuM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryRakuM</module>
+        
+        <module>../lib/BaseMathLibraryRakuM</module>
+        <module>../lib/BasicMathLibraryRakuM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryRakuM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryRakuM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryRakuM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryRakuM</module>
+        <module>../time/TimeJavaLibraryRakuM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryRakuM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryRakuM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryRakuM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryRakuM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryRakuM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPORakuM</module>
+
+        <module>../lib/TrigBaseLibraryRakuM</module>
+
+    </modules>
+
+</project>
+

@@ -65,7 +65,7 @@ class org::allbinary::logic::system::security::licensing::registration::Registra
         my $dataOutputStream = Any;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
             $!jf_logUtil.putF_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1('Write Configuration: ').append_1(self.toString_0()).toString_0(), self, 'write');
             my $fileInputStreamFactory = JR.c('org::allbinary::logic::io::FileStreamFactory').getInstance_0();
             my $fileOutputStream = $fileInputStreamFactory.getFileOutputStreamInstance_2(JR.c('org::allbinary::logic::string::StringUtil').getInstance_0().jf_EMPTY_STRING, $!jf_FILE);

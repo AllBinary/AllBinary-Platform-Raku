@@ -86,7 +86,7 @@ class org::allbinary::logic::system::hardware::linux::LinuxHardware is java::lan
             LEAVE {
             if ((($lineNumberReader).defined)) {
                 $lineNumberReader.close_0();
-            } Nil; }
+            }; Nil; }
             $!jf_componentInterfaceVector = JR.c('org::allbinary::util::BasicArrayListD').new.jinit_BasicArrayListD_0();
             $!jf_videoInterfaceVector = JR.c('org::allbinary::util::BasicArrayListD').new.jinit_BasicArrayListD_0();
             $!jf_hardDriveControllerInterfaceVector = JR.c('org::allbinary::util::BasicArrayListD').new.jinit_BasicArrayListD_0();

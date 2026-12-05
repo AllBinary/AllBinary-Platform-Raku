@@ -35,7 +35,7 @@ class org::allbinary::graphics::OpenGLBitmapFactory is org::allbinary::platform:
         return $jsf_OpenGLBitmapFactory__instance;
     }
     method createBitmap_3($width is copy, $height is copy, $config is copy) {
-        return JR.c('org::allbinary::graphics::OpenGLBitmap').new.jinit_OpenGLBitmap_1(JR.c('javax::microedition::lcdui::Image').createImage_2($width, $height));
+        return JR.c('org::allbinary::graphics::OpenGLBitmap').new.jinit_OpenGLBitmap_1(JR.c('javax::microedition::lcdui::Image').createImageWH_2($width, $height));
     }
     method decodeStream_1($inputStream is copy) {
         return JR.c('org::allbinary::graphics::OpenGLBitmap').new.jinit_OpenGLBitmap_1(JR.c('org::allbinary::image::ImageFactory').getInstance_0().createImageFromInputStream_1($inputStream));

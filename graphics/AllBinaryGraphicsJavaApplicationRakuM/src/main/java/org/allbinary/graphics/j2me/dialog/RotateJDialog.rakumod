@@ -72,13 +72,13 @@ class org::allbinary::graphics::j2me::dialog::RotateJDialog is javax::swing::JDi
             (self.getParent_0()).onHashMap_1($!jf_hashMap);
             self.setVisible_1(False);
             CATCH { default {
-                my $jcaughtN79000 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN79000, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN79000;
+                my $jcaughtN78986 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN78986, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN78986;
             my $commonStrings = JR.c('org::allbinary::string::CommonStrings').getInstance_0();
             $!jf_logUtil.putF_3($commonStrings.jf_EXCEPTION, self, 'jButton1ActionPerformed');
                 } else {
-                    JR.throw($jcaughtN79000);
+                    JR.throw($jcaughtN78986);
                 }
             } }
         }

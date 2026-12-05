@@ -53,7 +53,7 @@ class org::allbinary::logic::system::security::licensing::LicenseServerInitFileU
         my $fileOutputStream = $!jf_NULL_OUTPUT_STREAM;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream);; Nil; }
             my $resourceUtil = JR.c('org::allbinary::data::resource::ResourceUtil').getInstance_0();
             my $filePath = JR.c('org::allbinary::business::init::LicenseInitInfoUtil').getInstance_0().jf_INITFILENAME;
             my $inputStream = $resourceUtil.getResourceAsStream_1($filePath);

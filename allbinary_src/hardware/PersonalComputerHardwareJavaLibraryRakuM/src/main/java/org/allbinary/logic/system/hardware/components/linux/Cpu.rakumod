@@ -61,7 +61,7 @@ class org::allbinary::logic::system::hardware::components::linux::Cpu is java::l
             LEAVE {
             if ((($lineNumberReader).defined)) {
                 $lineNumberReader.close_0();
-            } Nil; }
+            }; Nil; }
             my $fileReader = JR.c('java::io::FileReader').new.jinit_FileReader_1($filePath);
             $lineNumberReader = JR.c('java::io::LineNumberReader').new.jinit_LineNumberReader_1($fileReader);
             $!jf_cpuHashMap = JR.c('org::allbinary::logic::StdUtil').getInstance_0().createHashMap_0();

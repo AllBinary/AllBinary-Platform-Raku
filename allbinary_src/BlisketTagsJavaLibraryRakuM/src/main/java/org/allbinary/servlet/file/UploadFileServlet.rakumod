@@ -40,7 +40,7 @@ class org::allbinary::servlet::file::UploadFileServlet is javax::servlet::http::
                 JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($response.getOutputStream_0());
             }
             if ((!JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($inputStream))) {
-            } Nil; }
+            }; Nil; }
             JR.c('org::allbinary::servlet::BlisketServletUtil').getInstance_0().init_1($request);
             $!jf_requestHashMap = JR.c('org::allbinary::logic::communication::http::request::MultipartRequestParams').new.jinit_MultipartRequestParams_1($request).toHashMap_0();
             my $filePath = $!jf_requestHashMap.get_1(JR.c('org::allbinary::logic::communication::http::file::upload::FileUploadData').getInstance_0().jf_UPLOAD_TO_FILE_PATH);
@@ -85,7 +85,7 @@ class org::allbinary::servlet::file::UploadFileServlet is javax::servlet::http::
             LEAVE {
             if ((($fileOutputStream).defined)) {
                 $fileOutputStream.close_0();
-            } Nil; }
+            }; Nil; }
             my $fileItem = $!jf_requestHashMap.get_1(JR.c('org::allbinary::logic::communication::http::file::upload::FileUploadData').getInstance_0().jf_FILE_DATA);
             if (((($fileItem).defined) && ($fileItem.getSize_0() > 1))) {
                 $!jf_fileName = JR.c('org::allbinary::logic::communication::http::request::HttpRequestUtil').getInstance_0().generateFileName_1($fileItem.getName_0());

@@ -47,7 +47,7 @@ class org::apache::commons::fileupload::FileItemUtil is java::lang::Object {
         {
             LEAVE {
             $streamUtil.close_1($outputStream);
-            $streamUtil.close_1($inputStream); Nil; }
+            $streamUtil.close_1($inputStream);; Nil; }
             $inputStream = $fileItem.openStream_0();
             $outputStream = JR.c('java::io::ByteArrayOutputStream').new.jinit_ByteArrayOutputStream_0();
             if ($fileItem.isFormField_0()) {

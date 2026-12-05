@@ -50,7 +50,7 @@ class org::allbinary::media::image::ImageJ2MEScaleUtil is java::lang::Object {
             my $originalHTMLImage = $image;
             $originalPlayNImage = $originalHTMLImage.getImage_0();
         }
-        my $scaledImage = JR.c('javax::microedition::lcdui::Image').createImage_2($width, $height);
+        my $scaledImage = JR.c('javax::microedition::lcdui::Image').createImageWH_2($width, $height);
         my $htmlImage = $scaledImage;
         my $canvasImage = $htmlImage.getImage_0();
         my $canvasSurface = $htmlImage.getCanvasSurface_1($canvasImage);

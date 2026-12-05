@@ -96,7 +96,7 @@ class org::allbinary::media::image::ImageModifierUtil is java::lang::Object {
     }
     method copy_4($imageArray is copy, $index is copy, $image is copy, $image3 is copy) {
         {
-            my $image2 = JR.c('javax::microedition::lcdui::Image').createImage_2($image3.width_0(), $image3.height_0());
+            my $image2 = JR.c('javax::microedition::lcdui::Image').createImageWH_2($image3.width_0(), $image3.height_0());
             my $graphics = $image2.getGraphics_0();
             $graphics.drawImage_4($image, 0, 0, JR.c('org::allbinary::graphics::Anchor').jsget_TOP_LEFT);
             $imageArray[$index] = $image2;

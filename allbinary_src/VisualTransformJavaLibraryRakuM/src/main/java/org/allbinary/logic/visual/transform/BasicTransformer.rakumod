@@ -37,7 +37,7 @@ class org::allbinary::logic::visual::transform::BasicTransformer is org::allbina
         {
             LEAVE {
             $!jf_streamUtil.close_1($outputStream);
-            $!jf_streamUtil.close_1($inputStream); Nil; }
+            $!jf_streamUtil.close_1($inputStream);; Nil; }
             $outputStream = JR.c('java::io::ByteArrayOutputStream').new.jinit_ByteArrayOutputStream_0();
             $inputStream = JR.c('org::allbinary::logic::io::AbFileInputStream').createFromAbFile_1($file);
             $outputStream = $!jf_streamUtil.get_3($inputStream, $outputStream, JR.newArray(16384, 0));
@@ -73,7 +73,7 @@ class org::allbinary::logic::visual::transform::BasicTransformer is org::allbina
         {
             LEAVE {
             $!jf_streamUtil.close_1($outputStream);
-            $!jf_streamUtil.close_1($inputStream); Nil; }
+            $!jf_streamUtil.close_1($inputStream);; Nil; }
             $outputStream = JR.c('java::io::ByteArrayOutputStream').new.jinit_ByteArrayOutputStream_0();
             $inputStream = JR.c('java::io::ByteArrayInputStream').new.jinit_ByteArrayInputStream_1(self.getTransformInfoInterface_0().getTemplate_0().getBytes_0());
             $outputStream = $!jf_streamUtil.get_3($inputStream, $outputStream, JR.newArray(16384, 0));
@@ -104,7 +104,7 @@ class org::allbinary::logic::visual::transform::BasicTransformer is org::allbina
         {
             LEAVE {
             $!jf_streamUtil.close_1($outputStream);
-            $!jf_streamUtil.close_1($inputStream); Nil; }
+            $!jf_streamUtil.close_1($inputStream);; Nil; }
             if (JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypes').jsget_LOGGING.contains_1(JR.c('org::allbinary::logic::communication::log::config::type::LogConfigTypeFactory').getInstance_0().jf_TAGHELPERFACTORY)) {
                 $!jf_logUtil.putF_3(self.getTransformInfoInterface_0().log_0(), self, 'setTemplateAsInputStream()');
             }

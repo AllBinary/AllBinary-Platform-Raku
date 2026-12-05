@@ -39,7 +39,7 @@ class org::allbinary::servlet::file::DownloadFileServlet is javax::servlet::http
             LEAVE {
             JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($response.getOutputStream_0());
             if ((!JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($inputStream))) {
-            } Nil; }
+            }; Nil; }
             JR.c('org::allbinary::servlet::BlisketServletUtil').getInstance_0().init_1($request);
             my $requestPath = $request.getRequestURI_0();
             if ((!($requestPath).defined)) {

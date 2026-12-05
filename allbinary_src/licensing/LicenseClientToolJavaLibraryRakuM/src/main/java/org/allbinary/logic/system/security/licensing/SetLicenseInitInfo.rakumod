@@ -59,13 +59,13 @@ class org::allbinary::logic::system::security::licensing::SetLicenseInitInfo is 
             JR.c('org::allbinary::business::init::LicenseInitInfoUtil').getInstance_0().write_1($licenseInitInfo);
             JR.c('org::allbinary::business::init::LicenseInitInfoUtil').getInstance_0().read_0();
             CATCH { default {
-                my $jcaughtN69171 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN69171, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN69171;
+                my $jcaughtN69157 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN69157, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN69157;
             JR.c('java::lang::System').jsget_out.print_1((JR.s('Error: ') ~ JR.str($e)));
             $e.printStackTrace_0();
                 } else {
-                    JR.throw($jcaughtN69171);
+                    JR.throw($jcaughtN69157);
                 }
             } }
         }

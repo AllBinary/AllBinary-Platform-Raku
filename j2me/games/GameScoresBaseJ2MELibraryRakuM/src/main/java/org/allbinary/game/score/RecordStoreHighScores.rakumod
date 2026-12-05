@@ -77,7 +77,7 @@ class org::allbinary::game::score::RecordStoreHighScores is org::allbinary::game
                         JR.throw($jcaughtN74214);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             $!jf_logUtil.putF_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1('Adding HighScore: ').appendlong_1($newHighScore.getScore_0()).toString_0(), self, $!jf_commonStrings.jf_ADD);
             if (self.isTooManyHighScores_0()) {
                 $!jf_logUtil.putF_3('Removing Lowest Score', self, $!jf_commonStrings.jf_ADD);
@@ -122,7 +122,7 @@ class org::allbinary::game::score::RecordStoreHighScores is org::allbinary::game
                         JR.throw($jcaughtN75296);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($!jf_abeClientInformation), True);
             my $recordEnum = $recordStore.enumerateRecords_3(JR.c('org::allbinary::game::configuration::persistance::NullRecordFilter').jsget_NULL_RECORD_FILTER, JR.c('org::allbinary::game::configuration::persistance::NullRecordComparator').jsget_NULL_RECORD_COMPARATOR, True);
             my $scoreComparator = ($!jf_recordComparatorInterface);
@@ -180,7 +180,7 @@ class org::allbinary::game::score::RecordStoreHighScores is org::allbinary::game
                         JR.throw($jcaughtN76859);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($!jf_abeClientInformation), True);
             self.setList_1(JR.c('org::allbinary::util::BasicArrayListD').new.jinit_BasicArrayListD_0());
             my $recordEnum = $recordStore.enumerateRecords_3(JR.c('org::allbinary::game::configuration::persistance::NullRecordFilter').jsget_NULL_RECORD_FILTER, JR.c('org::allbinary::game::configuration::persistance::NullRecordComparator').jsget_NULL_RECORD_COMPARATOR, True);

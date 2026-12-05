@@ -42,7 +42,7 @@ class org::allbinary::data::tree::dom::document::DomDocumentFileHelper is java::
         my $dataOutputStream = Any;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
             my $copyTransformerFactory = JR.c('javax::xml::transform::TransformerFactory').newInstance_0();
             my $copyTransformer = $copyTransformerFactory.newTransformer_0();
             my $domSource = JR.c('javax::xml::transform::dom::DOMSource').new.jinit_DOMSource_1($document);

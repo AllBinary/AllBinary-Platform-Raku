@@ -60,7 +60,7 @@ class org::allbinary::business::init::db::DbInitInfo is org::allbinary::business
             my $dataOutputStream = JR.c('org::allbinary::logic::io::DataOutputStreamFactory').getInstance_0().getInstanceForAbFile_1($newFile);
             {
                 LEAVE {
-                JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+                JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
                 my $cryptedJdbcDriver = JR.c('org::allbinary::logic::system::security::crypt::WeakCrypt').new.jinit_WeakCrypt_1(1).encrypt_1(self.getJdbcDriver_0()).getBytes_0();
                 my $cryptedName = JR.c('org::allbinary::logic::system::security::crypt::WeakCrypt').new.jinit_WeakCrypt_1(2).encrypt_1(self.getName_0()).getBytes_0();
                 my $cryptedUserName = JR.c('org::allbinary::logic::system::security::crypt::WeakCrypt').new.jinit_WeakCrypt_1(3).encrypt_1(self.getUserName_0()).getBytes_0();
@@ -99,7 +99,7 @@ class org::allbinary::business::init::db::DbInitInfo is org::allbinary::business
                 my $iData = JR.c('org::allbinary::logic::io::AbDataInputStream').new.jinit_AbDataInputStream_1($iFile);
                 {
                     LEAVE {
-                    JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($iData); Nil; }
+                    JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($iData);; Nil; }
                     my $decryptedJdbcDriver = JR.newString(JR.c('org::allbinary::logic::system::security::crypt::DatabaseEncoder').decode_1($iData.readUTF_0()));
                     my $decryptedName = JR.newString(JR.c('org::allbinary::logic::system::security::crypt::DatabaseEncoder').decode_1($iData.readUTF_0()));
                     my $decryptedUserName = JR.newString(JR.c('org::allbinary::logic::system::security::crypt::DatabaseEncoder').decode_1($iData.readUTF_0()));

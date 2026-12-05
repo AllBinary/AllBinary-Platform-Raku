@@ -58,7 +58,7 @@ class org::allbinary::data::generator::UniqueIdGenerator is java::lang::Object d
         {
             LEAVE {
             JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($idData);
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($idOutData); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($idOutData);; Nil; }
             my $idFile = JR.c('org::allbinary::logic::io::AbFileInputStream').createFromAbFile_1($!jf_newFile);
             $idData = JR.c('org::allbinary::logic::io::AbDataInputStream').new.jinit_AbDataInputStream_1($idFile);
             $!jf_id = $idData.readLong_0();

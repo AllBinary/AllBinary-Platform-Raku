@@ -52,13 +52,13 @@ class org::allbinary::logic::java::jar::JarUtil is java::lang::Object {
                 }
             }
             CATCH { default {
-                my $jcaughtN67111 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN67111, JR.c('java::io::IOException'))) {
-                    my $ex = $jcaughtN67111;
+                my $jcaughtN67097 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN67097, JR.c('java::io::IOException'))) {
+                    my $ex = $jcaughtN67097;
             JR.c('java::lang::System').jsget_err.println_1($ex);
             $ex.printStackTrace_0();
                 } else {
-                    JR.throw($jcaughtN67111);
+                    JR.throw($jcaughtN67097);
                 }
             } }
         }

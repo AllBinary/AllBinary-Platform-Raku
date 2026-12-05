@@ -68,7 +68,7 @@ class org::allbinary::game::score::HighScoreNamePersistanceSingleton is java::la
             if ((($recordStore).defined)) {
                 JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3('Closing RecordStore', self, $!jf_commonStrings.jf_delete);
                 $recordStore.closeRecordStore_0();
-            } Nil; }
+            }; Nil; }
             $!jf_logUtil.putF_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1('Deleting: ').appendint_1($deleteId).toString_0(), self, $!jf_commonStrings.jf_delete);
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);
             $recordStore.deleteRecord_1($deleteId);
@@ -104,7 +104,7 @@ class org::allbinary::game::score::HighScoreNamePersistanceSingleton is java::la
                         JR.throw($jcaughtN73796);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             if ((JR.same($!jf_name, JR.c('org::allbinary::logic::string::StringUtil').getInstance_0().jf_EMPTY_STRING))) {
                 my $LOADING_ID = 'Loading id: ';
                 $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);
@@ -156,7 +156,7 @@ class org::allbinary::game::score::HighScoreNamePersistanceSingleton is java::la
                         JR.throw($jcaughtN75205);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             $!jf_logUtil.putF_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1('Saving: ').append_1($name).toString_0(), self, $!jf_commonStrings.jf_SAVE);
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);
             my $byteArrayOutputStream = JR.c('java::io::ByteArrayOutputStream').new.jinit_ByteArrayOutputStream_0();

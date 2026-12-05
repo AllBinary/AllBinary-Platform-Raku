@@ -165,11 +165,21 @@
         </dependency>
 -->
 
+        <!-- The SWT jar has no Raku sources so the NoSWT org.eclipse.swt.widgets.Display stub is used like Lua and Go (PlannedLanguageSwtPomFixer) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryRaku</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+        </dependency>
+<!-- PlannedLanguageSwtPomFixer: the SWT jar has no planned language version
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Raku</artifactId>
             <version>4.4.2.0</version>
         </dependency>
+        -->
 
 <!--    
         <dependency>
@@ -335,7 +345,6 @@
                                 <argument>G:/mnt/bc/mydev/workingraku/j2me/CommonJavaLibraryRakuM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingraku/allbinary_src/LogRakuM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingraku/j2me/TempBaseJavaLibraryRakuM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyraku/graphics/swt/org.eclipse.swt.win32.win32.x86_64/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyraku/embedded/j2me/microemulator/2_0_4/microemu-javase-swtRaku/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyraku/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpRaku/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingraku/j2me/games/GameConfigurationJavaLibraryRakuM/src/main/java</argument>

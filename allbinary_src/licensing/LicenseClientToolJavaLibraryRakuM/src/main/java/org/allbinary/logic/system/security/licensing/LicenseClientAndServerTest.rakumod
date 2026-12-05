@@ -70,13 +70,13 @@ class org::allbinary::logic::system::security::licensing::LicenseClientAndServer
                     $!jf_logUtil.putF_3((JR.s($RESULT) ~ JR.s($stringBuffer.toString_0())), self, 'test');
                     $stringBuffer.delete_2(0, $stringBuffer.length_0());
                     CATCH { default {
-                        my $jcaughtN70439 = JR.caught($_);
-                        if (JR.instanceOf($jcaughtN70439, JR.c('java::lang::Exception'))) {
-                            my $e = $jcaughtN70439;
+                        my $jcaughtN70425 = JR.caught($_);
+                        if (JR.instanceOf($jcaughtN70425, JR.c('java::lang::Exception'))) {
+                            my $e = $jcaughtN70425;
                     $list.add_1($serverName);
                     $!jf_logUtil.put_4((JR.s('Test Error: ') ~ JR.s($stringBuffer.toString_0())), self, 'test', $e);
                         } else {
-                            JR.throw($jcaughtN70439);
+                            JR.throw($jcaughtN70425);
                         }
                     } }
                 }
@@ -84,12 +84,12 @@ class org::allbinary::logic::system::security::licensing::LicenseClientAndServer
             }
             $!jf_logUtil.putF_3((JR.s((JR.s((JR.s('Total Servers Failed: ') ~ JR.str($list.size_0()))) ~ JR.s(' Failed Servers: '))) ~ JR.s($list.toString_0())), self, 'test');
             CATCH { default {
-                my $jcaughtN70083 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN70083, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN70083;
+                my $jcaughtN70069 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN70069, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN70069;
             $!jf_logUtil.put_4((JR.s('Test Error: ') ~ JR.s($stringBuffer.toString_0())), self, 'test', $e);
                 } else {
-                    JR.throw($jcaughtN70083);
+                    JR.throw($jcaughtN70069);
                 }
             } }
         }
@@ -100,13 +100,13 @@ class org::allbinary::logic::system::security::licensing::LicenseClientAndServer
             my $licensingTest = JR.c('org::allbinary::logic::system::security::licensing::LicenseClientAndServerTest').new.jinit_LicenseClientAndServerTest_1($args);
             $licensingTest.test_0();
             CATCH { default {
-                my $jcaughtN71361 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN71361, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN71361;
+                my $jcaughtN71347 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN71347, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN71347;
             my $logUtil = JR.c('org::allbinary::logic::communication::log::LogUtil').getInstance_0();
             $logUtil.put_4(JR.c('org::allbinary::string::CommonStrings').getInstance_0().jf_EXCEPTION, 'main()', 'main()', $e);
                 } else {
-                    JR.throw($jcaughtN71361);
+                    JR.throw($jcaughtN71347);
                 }
             } }
         }

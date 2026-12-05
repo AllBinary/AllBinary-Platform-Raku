@@ -52,7 +52,7 @@ class org::allbinary::logic::io::file::FileUtil is java::lang::Object {
     multi method write_2($inputStream is copy where { !.defined || JR.instanceOf($_, JR.c('java::io::InputStream')) }, $dataOutputStream is copy where { !.defined || JR.instanceOf($_, JR.c('org::allbinary::logic::io::AbDataOutputStream')) }) {
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
             $dataOutputStream = JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().get_3($inputStream, $dataOutputStream, JR.newArray(16384, 0));
             $dataOutputStream.flush_0();
         }
@@ -60,7 +60,7 @@ class org::allbinary::logic::io::file::FileUtil is java::lang::Object {
     method write_3($inputStream is copy, $dataOutputStream is copy, $buffer is copy) {
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
             $dataOutputStream = JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().get_3($inputStream, $dataOutputStream, $buffer);
             $dataOutputStream.flush_0();
         }
@@ -69,7 +69,7 @@ class org::allbinary::logic::io::file::FileUtil is java::lang::Object {
         {
             LEAVE {
             JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataInputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataInputStream);; Nil; }
             $dataOutputStream = JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().get_3($dataInputStream, $dataOutputStream, JR.newArray(16384, 0));
             $dataOutputStream.flush_0();
         }
@@ -486,7 +486,7 @@ class org::allbinary::logic::io::file::FileUtil is java::lang::Object {
         my $dataOutputStream = Any;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($dataOutputStream);; Nil; }
             JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1($!jf_WRITE_LABEL).append_1($filePath).append_1($!jf_DATA_LABEL).append_1($string).toString_0(), self, $!jf_WRITE_METHOD);
             my $fileInputStreamFactory = JR.c('org::allbinary::logic::io::FileStreamFactory').getInstance_0();
             my $fileOutputStream = $fileInputStreamFactory.getFileOutputStreamInstance_2(JR.c('org::allbinary::logic::string::StringUtil').getInstance_0().jf_EMPTY_STRING, $filePath);

@@ -112,7 +112,7 @@ class org::allbinary::emulator::device::TrueTypeFontUtil is org::allbinary::emul
         my $cellsPerRow5 = JR.arith('MULTIPLY', self.jf_CELLS_PER_ROW, 5);
         my $cellsPerRow6 = JR.arith('MULTIPLY', self.jf_CELLS_PER_ROW, 6);
         my $cellsPerRow7 = JR.arith('MULTIPLY', self.jf_CELLS_PER_ROW, 7);
-        my $image = JR.c('javax::microedition::lcdui::Image').createImage_2(self.jf_textureSize, self.jf_textureSize);
+        my $image = JR.c('javax::microedition::lcdui::Image').createImageWH_2(self.jf_textureSize, self.jf_textureSize);
         my $graphics = $image.getGraphics_0();
         $graphics.setColor_1($basicColor.intValue_0());
         my $biggestHeight = 0;

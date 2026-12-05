@@ -53,12 +53,12 @@ class org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog is javax::swing
             self.getContentPane_0().add_1($submitButton);
             self.show_0();
             CATCH { default {
-                my $jcaughtN77232 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN77232, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN77232;
+                my $jcaughtN77218 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN77218, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN77218;
             JR.throw($e);
                 } else {
-                    JR.throw($jcaughtN77232);
+                    JR.throw($jcaughtN77218);
                 }
             } }
         }
@@ -77,12 +77,12 @@ class org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog is javax::swing
             $!jf_parent.add_1($workAreaJPanel);
             self.dispose_0();
             CATCH { default {
-                my $jcaughtN78122 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN78122, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN78122;
+                my $jcaughtN78108 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN78108, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN78108;
             JR.throw($e);
                 } else {
-                    JR.throw($jcaughtN78122);
+                    JR.throw($jcaughtN78108);
                 }
             } }
         }
@@ -100,11 +100,11 @@ class org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog is javax::swing
         {
             JR.c('org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog').new.jinit_NewWorkAreaJDialog_4(JR.c('org::allbinary::graphics::j2me::MyFrame').new.jinit_MyFrame_0(), True, JR.c('org::allbinary::graphics::j2me::dialog::Dimension').new.jinit_Dimension_2(100, 100), 'testing').show_0();
             CATCH { default {
-                my $jcaughtN78791 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN78791, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN78791;
+                my $jcaughtN78777 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN78777, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN78777;
                 } else {
-                    JR.throw($jcaughtN78791);
+                    JR.throw($jcaughtN78777);
                 }
             } }
         }
@@ -134,11 +134,11 @@ class org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog_NewWorkAreaJDia
             {
                 $!jf_jouter.disposeNewDialog_0();
                 CATCH { default {
-                    my $jcaughtN79049 = JR.caught($_);
-                    if (JR.instanceOf($jcaughtN79049, JR.c('java::lang::Exception'))) {
-                        my $e = $jcaughtN79049;
+                    my $jcaughtN79035 = JR.caught($_);
+                    if (JR.instanceOf($jcaughtN79035, JR.c('java::lang::Exception'))) {
+                        my $e = $jcaughtN79035;
                     } else {
-                        JR.throw($jcaughtN79049);
+                        JR.throw($jcaughtN79035);
                     }
                 } }
             }

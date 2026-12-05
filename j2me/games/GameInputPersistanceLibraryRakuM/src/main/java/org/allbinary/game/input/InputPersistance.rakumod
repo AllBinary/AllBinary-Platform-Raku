@@ -35,7 +35,7 @@ class org::allbinary::game::input::InputPersistance is org::allbinary::game::con
             if ((($recordStore).defined)) {
                 JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3(self.jf_persistanceStrings.jf_CLOSING_RECORDSTORE, self, self.jf_persistanceStrings.jf_LOAD_ALL);
                 $recordStore.closeRecordStore_0();
-            } Nil; }
+            }; Nil; }
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);
             my $recordEnum = $recordStore.enumerateRecords_3(JR.c('org::allbinary::game::configuration::persistance::NullRecordFilter').jsget_NULL_RECORD_FILTER, JR.c('org::allbinary::game::configuration::persistance::NullRecordComparator').jsget_NULL_RECORD_COMPARATOR, True);
             my $gameActionInputId = 0;
@@ -114,7 +114,7 @@ class org::allbinary::game::input::InputPersistance is org::allbinary::game::con
             if ((($recordStore).defined)) {
                 JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3(self.jf_persistanceStrings.jf_CLOSING_RECORDSTORE, self, self.jf_commonStrings.jf_SAVE);
                 $recordStore.closeRecordStore_0();
-            } Nil; }
+            }; Nil; }
             my $stringBuffer = JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0();
             JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3($stringBuffer.append_1(self.jf_persistanceStrings.jf_SAVING).append_1(JR.c('org::allbinary::logic::string::StringUtil').getInstance_0().toString_1($hashtable)).toString_0(), self, self.jf_commonStrings.jf_SAVE);
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);

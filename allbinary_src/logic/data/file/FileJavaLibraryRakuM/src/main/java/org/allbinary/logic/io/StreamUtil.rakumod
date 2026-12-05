@@ -47,7 +47,7 @@ class org::allbinary::logic::io::StreamUtil is java::lang::Object {
         my $outputStream = $outputStream2;
         {
             LEAVE {
-            self.close_1($outputStream); Nil; }
+            self.close_1($outputStream);; Nil; }
             self.get_3($inputStream, $outputStream, $byteArray);
             return $outputStream.toByteArray_0();
             CATCH { default {

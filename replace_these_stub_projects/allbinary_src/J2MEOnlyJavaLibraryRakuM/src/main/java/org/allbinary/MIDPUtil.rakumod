@@ -31,19 +31,19 @@ class org::allbinary::MIDPUtil is java::lang::Object {
         return $jsf_MIDPUtil__instance;
     }
     method createImageWH_2($width is copy, $height is copy) {
-        return JR.c('javax::microedition::lcdui::Image').createImage_2($width, $height);
+        return JR.c('javax::microedition::lcdui::Image').createImageWH_2($width, $height);
     }
     method createImageFromByteArray_3($imageData is copy, $imageOffset is copy, $imageLength is copy) {
-        return JR.c('javax::microedition::lcdui::Image').createImage_3($imageData, $imageOffset, $imageLength);
+        return JR.c('javax::microedition::lcdui::Image').createImageFromByteArray_3($imageData, $imageOffset, $imageLength);
     }
     method createImageFromInputStream_1($inputStream is copy) {
-        return JR.c('javax::microedition::lcdui::Image').createImage_1($inputStream);
+        return JR.c('javax::microedition::lcdui::Image').createImageFromInputStream_1($inputStream);
     }
     method createPlayerFromInputStream_2($inputStream is copy, $type is copy) {
-        return JR.c('javax::microedition::media::Manager').createPlayer_2($inputStream, $type);
+        return JR.c('javax::microedition::media::Manager').createPlayerFromInputStream_2($inputStream, $type);
     }
     method appendItem_2($form is copy, $item is copy) {
-        return $form.append_1($item);
+        return $form.appendItem_1($item);
     }
 }
 

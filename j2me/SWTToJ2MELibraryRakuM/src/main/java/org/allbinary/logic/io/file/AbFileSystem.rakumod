@@ -57,7 +57,7 @@ class org::allbinary::logic::io::file::AbFileSystem is java::lang::Object {
         my $closeable = JR.c('org::allbinary::logic::NullUtil').getInstance_0().jf_NULL_OBJECT;
         {
             LEAVE {
-            self.close_1($closeable); Nil; }
+            self.close_1($closeable);; Nil; }
             my $idFile = JR.c('java::io::FileInputStream').new.jinit_FileInputStream_1($fileName);
             $closeable = $idFile;
             my $size = $idFile.read_1($bytes);

@@ -64,7 +64,7 @@ class org::allbinary::logic::io::file::FileLockUtil is java::lang::Object {
     }
     multi method getLock_1($file is copy where { !.defined || JR.instanceOf($_, JR.c('org::allbinary::logic::io::file::AbFile')) }) {
         {
-            LEAVE { Nil; }
+            LEAVE {; Nil; }
             return self.getLock_1(JR.c('org::allbinary::logic::io::AbFileOutputStream').createFromAbFileAppend_2($file, True));
             CATCH { default {
                 my $jcaughtN70358 = JR.caught($_);
@@ -82,7 +82,7 @@ class org::allbinary::logic::io::file::FileLockUtil is java::lang::Object {
         {
             LEAVE {
             $!jf_logUtil.putF_3('Finally - Closing FileOutputStream', self, 'getLock');
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream);; Nil; }
             my $fileLock = self.getLock_1($fileOutputStream.getChannel_0());
             return $fileLock;
             CATCH { default {
@@ -101,7 +101,7 @@ class org::allbinary::logic::io::file::FileLockUtil is java::lang::Object {
         {
             LEAVE {
             $!jf_logUtil.putF_3('Finally - Closing FileChannel', self, 'getLock');
-            $fileChannel.close_0(); Nil; }
+            $fileChannel.close_0();; Nil; }
             my $fileLock = $fileChannel.tryLock_0();
             return $fileLock;
             CATCH { default {

@@ -93,7 +93,7 @@ class org::allbinary::configuration::ApplicationConfiguration is java::lang::Obj
         my $closeable = JR.c('org::allbinary::logic::io::NullCloseable').jsget_NULL_CLOSEABLE;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($closeable); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($closeable);; Nil; }
             $!jf_logUtil.putF_3((JR.s('Write Configuration: ') ~ JR.s(self.toString_0())), self, 'write');
             my $fileInputStreamFactory = JR.c('org::allbinary::logic::io::FileStreamFactory').getInstance_0();
             my $fileOutputStream = $fileInputStreamFactory.getFileOutputStreamInstance_2(JR.c('org::allbinary::logic::string::StringUtil').getInstance_0().jf_EMPTY_STRING, $!jf_FILE);

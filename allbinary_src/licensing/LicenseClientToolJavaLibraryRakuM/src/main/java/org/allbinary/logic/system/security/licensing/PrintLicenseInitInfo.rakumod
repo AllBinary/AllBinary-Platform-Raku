@@ -47,13 +47,13 @@ class org::allbinary::logic::system::security::licensing::PrintLicenseInitInfo i
             }
             }
             CATCH { default {
-                my $jcaughtN68306 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN68306, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN68306;
+                my $jcaughtN68292 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN68292, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN68292;
             JR.c('java::lang::System').jsget_out.print_1((JR.s('Error: ') ~ JR.str($e)));
             $e.printStackTrace_0();
                 } else {
-                    JR.throw($jcaughtN68306);
+                    JR.throw($jcaughtN68292);
                 }
             } }
         }

@@ -95,12 +95,12 @@ class org::allbinary::animation::SVGAsJSONSimpleLoader is java::lang::Object {
             }
             return self.toPoints_1($pointVector);
             CATCH { default {
-                my $jcaughtN70168 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN70168, JR.c('org::json::me::JSONException'))) {
-                    my $e = $jcaughtN70168;
+                my $jcaughtN70154 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN70154, JR.c('org::json::me::JSONException'))) {
+                    my $e = $jcaughtN70154;
             JR.throw(JR.c('java::lang::IllegalArgumentException').new.jinit_IllegalArgumentException_2($!jf_ERROR_PARSE_SVG_JSON, $e));
                 } else {
-                    JR.throw($jcaughtN70168);
+                    JR.throw($jcaughtN70154);
                 }
             } }
         }
@@ -181,12 +181,12 @@ class org::allbinary::animation::SVGAsJSONSimpleLoader is java::lang::Object {
                 return self.toInt_2($value, $key);
             }
             CATCH { default {
-                my $jcaughtN74231 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN74231, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN74231;
+                my $jcaughtN74217 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN74217, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN74217;
             $e.printStackTrace_0();
                 } else {
-                    JR.throw($jcaughtN74231);
+                    JR.throw($jcaughtN74217);
                 }
             } }
         }

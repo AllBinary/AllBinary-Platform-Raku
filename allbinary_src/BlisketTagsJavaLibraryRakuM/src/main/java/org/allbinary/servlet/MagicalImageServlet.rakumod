@@ -36,7 +36,7 @@ class org::allbinary::servlet::MagicalImageServlet is javax::servlet::http::Http
             JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($response.getOutputStream_0());
             if ((!JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($inputStream))) {
                 $response.sendError_1(JR.c('javax::servlet::http::HttpServletResponse').jsget_SC_NOT_FOUND);
-            } Nil; }
+            }; Nil; }
             JR.c('org::allbinary::servlet::BlisketServletUtil').getInstance_0().init_1($request);
             my $requestURI = $request.getRequestURI_0();
             my $file = JR.c('org::allbinary::logic::io::file::AbFile').createAbFile_1((JR.s(JR.c('org::allbinary::globals::URLGLOBALS').getWebappPath_0()) ~ JR.s($requestURI)));

@@ -204,12 +204,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
         {
             JR.c('java::awt::Desktop').getDesktop_0().browse_1($!jf_uri);
             CATCH { default {
-                my $jcaughtN90425 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN90425, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN90425;
+                my $jcaughtN90411 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90411, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90411;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'subscriptionJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN90425);
+                    JR.throw($jcaughtN90411);
                 }
             } }
         }
@@ -218,12 +218,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
         {
             JR.c('java::awt::Desktop').getDesktop_0().browse_1($!jf_uri);
             CATCH { default {
-                my $jcaughtN90636 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN90636, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN90636;
+                my $jcaughtN90622 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90622, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90622;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'updatesJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN90636);
+                    JR.throw($jcaughtN90622);
                 }
             } }
         }
@@ -237,12 +237,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
         {
             JR.c('org::allbinary::input::automation::osgi::DesktopBundle').new.jinit_DesktopBundle_0().start_0();
             CATCH { default {
-                my $jcaughtN91013 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN91013, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN91013;
+                my $jcaughtN90999 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90999, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90999;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'modulesJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN91013);
+                    JR.throw($jcaughtN90999);
                 }
             } }
         }
@@ -285,12 +285,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
                 $!jf_gameRobotJTabbedPane.setEnabledAt_2(1, False);
             }
             CATCH { default {
-                my $jcaughtN91849 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN91849, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN91849;
+                my $jcaughtN91835 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN91835, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN91835;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'gameAutomationRobotModuleJListValueChanged', $e);
                 } else {
-                    JR.throw($jcaughtN91849);
+                    JR.throw($jcaughtN91835);
                 }
             } }
         }
@@ -323,12 +323,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
                 $!jf_noModuleSelectedJDialog.setLocationRelativeTo_1(self);
             }
             CATCH { default {
-                my $jcaughtN92956 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN92956, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN92956;
+                my $jcaughtN92942 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN92942, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN92942;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'startJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN92956);
+                    JR.throw($jcaughtN92942);
                 }
             } }
         }
@@ -365,12 +365,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
             $!jf_logUtil.putF_3($!jf_commonStrings.jf_START, self, 'onAdd');
             JR.c('org::allbinary::input::automation::robot::InputRobotFactory').getInstance_0().add_1($inputAutomationRobotChangeEvent.getInputAutomationRobotInterfaceWrapper_0().getInputRobotInterface_0());
             CATCH { default {
-                my $jcaughtN94234 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN94234, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN94234;
+                my $jcaughtN94220 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN94220, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN94220;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'onAdd', $e);
                 } else {
-                    JR.throw($jcaughtN94234);
+                    JR.throw($jcaughtN94220);
                 }
             } }
         }
@@ -380,12 +380,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
             $!jf_logUtil.putF_3($!jf_commonStrings.jf_START, self, 'onRemove');
             JR.c('org::allbinary::input::automation::robot::InputRobotFactory').getInstance_0().add_1($inputAutomationRobotChangeEvent.getInputAutomationRobotInterfaceWrapper_0().getInputRobotInterface_0());
             CATCH { default {
-                my $jcaughtN94495 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN94495, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN94495;
+                my $jcaughtN94481 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN94481, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN94481;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'onRemove', $e);
                 } else {
-                    JR.throw($jcaughtN94495);
+                    JR.throw($jcaughtN94481);
                 }
             } }
         }
@@ -396,12 +396,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
             $!jf_inputAutomationModuleConfigurations.add_1($inputAutomationConfigurationChangeEvent.getInputAutomationModuleConfiguration_0());
             self.init_0();
             CATCH { default {
-                my $jcaughtN94756 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN94756, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN94756;
+                my $jcaughtN94742 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN94742, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN94742;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'onAdd', $e);
                 } else {
-                    JR.throw($jcaughtN94756);
+                    JR.throw($jcaughtN94742);
                 }
             } }
         }
@@ -421,12 +421,12 @@ class org::allbinary::input::automation::InputAutomationJFrame is javax::swing::
             $inputAutomationModuleConfigurations.remove_1($inputAutomationConfigurationChangeEvent.getInputAutomationModuleConfiguration_0());
             self.init_0();
             CATCH { default {
-                my $jcaughtN95023 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN95023, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN95023;
+                my $jcaughtN95009 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN95009, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN95009;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'onRemove', $e);
                 } else {
-                    JR.throw($jcaughtN95023);
+                    JR.throw($jcaughtN95009);
                 }
             } }
         }
@@ -761,12 +761,12 @@ class org::allbinary::input::automation::InputAutomationJFrame_InputAutomationJF
                 }
                 JR.c('org::allbinary::input::automation::InputAutomationJFrame').jsget_INPUTAUTOMATION_JFRAME.setVisible_1(True);
                 CATCH { default {
-                    my $jcaughtN98755 = JR.caught($_);
-                    if (JR.instanceOf($jcaughtN98755, JR.c('java::lang::Exception'))) {
-                        my $e = $jcaughtN98755;
+                    my $jcaughtN98741 = JR.caught($_);
+                    if (JR.instanceOf($jcaughtN98741, JR.c('java::lang::Exception'))) {
+                        my $e = $jcaughtN98741;
                 $logUtil.put_4($commonStrings.jf_EXCEPTION, self, $commonStrings.jf_RUN, $e);
                     } else {
-                        JR.throw($jcaughtN98755);
+                        JR.throw($jcaughtN98741);
                     }
                 } }
             }

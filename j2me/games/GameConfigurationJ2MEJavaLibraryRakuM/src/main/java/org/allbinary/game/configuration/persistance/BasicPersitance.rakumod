@@ -57,7 +57,7 @@ class org::allbinary::game::configuration::persistance::BasicPersitance is java:
             if ((($recordStore).defined)) {
                 JR.c('org::allbinary::logic::communication::log::PreLogUtil').put_3($!jf_persistanceStrings.jf_CLOSING_RECORDSTORE, self, $!jf_commonStrings.jf_delete);
                 $recordStore.closeRecordStore_0();
-            } Nil; }
+            }; Nil; }
             $!jf_logUtil.putF_3(JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0().append_1($!jf_persistanceStrings.jf_DELETING_WITH_ID).appendint_1($deleteId).toString_0(), self, $!jf_commonStrings.jf_delete);
             $recordStore = JR.c('javax::microedition::rms::RecordStore').openRecordStore_2(self.getRecordId_1($abeClientInformation), True);
             $recordStore.deleteRecord_1($deleteId);

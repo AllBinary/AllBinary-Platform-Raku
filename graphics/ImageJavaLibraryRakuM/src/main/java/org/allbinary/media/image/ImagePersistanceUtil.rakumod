@@ -40,7 +40,7 @@ class org::allbinary::media::image::ImagePersistanceUtil is java::lang::Object {
         {
             LEAVE {
             $fileOutputStream.flush_0();
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($fileOutputStream);; Nil; }
             $batikPNGImageWriter.writeImage_2($bufferedImage, $fileOutputStream);
         }
         $!jf_logUtil.putF_3((JR.s('Wrote Image: ') ~ JR.s($file.getAbsolutePath_0())), self, $!jf_commonStrings.jf_SAVE);
@@ -84,7 +84,7 @@ class org::allbinary::media::image::ImagePersistanceUtil is java::lang::Object {
                         JR.throw($jcaughtN69794);
                     }
                 } }
-            } Nil; }
+            }; Nil; }
             my $iter = JR.c('javax::imageio::ImageIO').getImageWritersByFormatName_1('jpeg');
             if ((!$iter.hasNext_0())) {
                 $!jf_logUtil.putF_3('Unable to save image to jpeg file type.', self, $!jf_commonStrings.jf_SAVE);

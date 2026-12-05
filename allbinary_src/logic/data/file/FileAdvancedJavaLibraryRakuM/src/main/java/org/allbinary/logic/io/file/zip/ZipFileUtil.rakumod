@@ -96,7 +96,7 @@ class org::allbinary::logic::io::file::zip::ZipFileUtil is java::lang::Object {
         my $inputStream = Any;
         {
             LEAVE {
-            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($inputStream); Nil; }
+            JR.c('org::allbinary::logic::io::StreamUtil').getInstance_0().close_1($inputStream);; Nil; }
             $inputStream = JR.c('java::util::zip::ZipInputStream').new.jinit_ZipInputStream_1(JR.c('org::allbinary::logic::io::AbFileInputStream').createFromAbFile_1($zipFile));
             my $zipEntry = Any;
             my $stringBuffer = JR.c('org::allbinary::logic::string::StringMaker').new.jinit_StringMaker_0();

@@ -57,7 +57,7 @@ class org::allbinary::logic::io::file::AbFileSystem is java::lang::Object {
         my $closeable = JR.c('org::allbinary::logic::NullUtil').getInstance_0().jf_NULL_OBJECT;
         {
             LEAVE {
-            self.close_1($closeable); Nil; }
+            self.close_1($closeable);; Nil; }
             my $idFile = JR.c('java::io::FileInputStream').new.jinit_FileInputStream_1($fileName);
             $closeable = $idFile;
             my $size = $idFile.read_1($bytes);
@@ -65,12 +65,12 @@ class org::allbinary::logic::io::file::AbFileSystem is java::lang::Object {
                 return JR.newString($bytes, 0, $size);
             }
             CATCH { default {
-                my $jcaughtN70595 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN70595, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN70595;
+                my $jcaughtN70581 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN70581, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN70581;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'readAsString', $e);
                 } else {
-                    JR.throw($jcaughtN70595);
+                    JR.throw($jcaughtN70581);
                 }
             } }
         }
@@ -84,13 +84,13 @@ class org::allbinary::logic::io::file::AbFileSystem is java::lang::Object {
             }
             return True;
             CATCH { default {
-                my $jcaughtN71050 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN71050, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN71050;
+                my $jcaughtN71036 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN71036, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN71036;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, $!jf_commonStrings.jf_CLOSE, $e);
             return False;
                 } else {
-                    JR.throw($jcaughtN71050);
+                    JR.throw($jcaughtN71036);
                 }
             } }
         }

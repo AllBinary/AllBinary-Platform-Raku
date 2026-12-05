@@ -46,7 +46,7 @@ class org::allbinary::logic::system::hardware::android::AndroidHardware is java:
             LEAVE {
             if ((($lineNumberReader).defined)) {
                 $lineNumberReader.close_0();
-            } Nil; }
+            }; Nil; }
             $lineNumberReader = self.get_1($filePath);
             CATCH { default {
                 my $jcaughtN69939 = JR.caught($_);

@@ -322,12 +322,12 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
         {
             JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').fire_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEvent').new.jinit_MyCanvasEvent_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventSource').new.jinit_MyCanvasEventSource_2(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').jsget_EXPLODE, Any)));
             CATCH { default {
-                my $jcaughtN88302 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN88302, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN88302;
+                my $jcaughtN88288 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN88288, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN88288;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'explodeAllJMenuItemMousePressed', $e);
                 } else {
-                    JR.throw($jcaughtN88302);
+                    JR.throw($jcaughtN88288);
                 }
             } }
         }
@@ -336,12 +336,12 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
         {
             JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').fire_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEvent').new.jinit_MyCanvasEvent_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventSource').new.jinit_MyCanvasEventSource_2(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').jsget_AUTOEXPLODE, Any)));
             CATCH { default {
-                my $jcaughtN88555 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN88555, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN88555;
+                my $jcaughtN88541 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN88541, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN88541;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'autoExplodeJMenuItemMousePressed', $e);
                 } else {
-                    JR.throw($jcaughtN88555);
+                    JR.throw($jcaughtN88541);
                 }
             } }
         }
@@ -396,12 +396,12 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
         {
             JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').fire_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEvent').new.jinit_MyCanvasEvent_1(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventSource').new.jinit_MyCanvasEventSource_2(JR.c('org::allbinary::graphics::j2me::workarea::canvas::event::MyCanvasEventService').jsget_CENTER, Any)));
             CATCH { default {
-                my $jcaughtN90122 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN90122, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN90122;
+                my $jcaughtN90108 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90108, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90108;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'centerJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN90122);
+                    JR.throw($jcaughtN90108);
                 }
             } }
         }
@@ -416,12 +416,12 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
         {
             self.getSelectedWorkArea_0().autoMirror_0();
             CATCH { default {
-                my $jcaughtN90497 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN90497, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN90497;
+                my $jcaughtN90483 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90483, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90483;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'centerJMenuItemActionPerformed', $e);
                 } else {
-                    JR.throw($jcaughtN90497);
+                    JR.throw($jcaughtN90483);
                 }
             } }
         }
@@ -440,12 +440,12 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             }
             $!jf_fileJDialog.setVisible_1(False);
             CATCH { default {
-                my $jcaughtN90675 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN90675, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN90675;
+                my $jcaughtN90661 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN90661, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN90661;
             $!jf_logUtil.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'onFiles', $e);
                 } else {
-                    JR.throw($jcaughtN90675);
+                    JR.throw($jcaughtN90661);
                 }
             } }
         }
@@ -456,14 +456,14 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             my $dim = self.getSize_0();
             my $newDialog = JR.c('org::allbinary::graphics::j2me::dialog::NewWorkAreaJDialog').new.jinit_NewWorkAreaJDialog_4(self, False, $dim, $newName);
             CATCH { default {
-                my $jcaughtN91227 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN91227, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN91227;
+                my $jcaughtN91213 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN91213, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN91213;
             if (JR.c('org::allbinary::log::LOGGING').contains_1(JR.c('org::allbinary::log::LOGGING').jsget_MENUEVENT)) {
                 $!jf_guiLog.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'newJMenuItemActionPerformed', $e);
             }
                 } else {
-                    JR.throw($jcaughtN91227);
+                    JR.throw($jcaughtN91213);
                 }
             } }
         }
@@ -473,14 +473,14 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             $!jf_logUtil.putF_3('Starting', self, 'openImageJMenuItemActionPerformed');
             $!jf_fileJDialog.setVisible_1(True);
             CATCH { default {
-                my $jcaughtN91555 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN91555, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN91555;
+                my $jcaughtN91541 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN91541, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN91541;
             if (JR.c('org::allbinary::log::LOGGING').contains_1(JR.c('org::allbinary::log::LOGGING').jsget_MENUEVENT)) {
                 $!jf_guiLog.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'open', $e);
             }
                 } else {
-                    JR.throw($jcaughtN91555);
+                    JR.throw($jcaughtN91541);
                 }
             } }
         }
@@ -493,14 +493,14 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             $!jf_logUtil.putF_3((JR.s('Export: ') ~ JR.s(JR.c('org::allbinary::dom::DomHelper').getInstance_0().toString_1($document))), self, 'exportJMenuItem1ActionPerformed');
             $!jf_xslHelper.export_3($file, (JR.s((JR.s($jsf_MyFrame__TEMPLATE_EXPORT_PATH) ~ JR.s('/'))) ~ JR.s($!jf_JAVA_TEMPLATE)), $document);
             CATCH { default {
-                my $jcaughtN91795 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN91795, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN91795;
+                my $jcaughtN91781 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN91781, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN91781;
             if (JR.c('org::allbinary::log::LOGGING').contains_1(JR.c('org::allbinary::log::LOGGING').jsget_MENUEVENT)) {
                 $!jf_guiLog.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'export', $e);
             }
                 } else {
-                    JR.throw($jcaughtN91795);
+                    JR.throw($jcaughtN91781);
                 }
             } }
         }
@@ -510,14 +510,14 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             my $workAreaJPanel = $!jf_jTabbedPane.getSelectedComponent_0();
             JR.c('org::allbinary::dom::DomHelper').getInstance_0().save_2(JR.c('java::io::File').new.jinit_File_1((JR.s((JR.s((JR.s($jsf_MyFrame__SAVE_PATH) ~ JR.s('/'))) ~ JR.s($workAreaJPanel.getName_0()))) ~ JR.s($!jf_SAVEEXTENSION))), $workAreaJPanel.toDocument_0());
             CATCH { default {
-                my $jcaughtN92328 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN92328, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN92328;
+                my $jcaughtN92314 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN92314, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN92314;
             if (JR.c('org::allbinary::log::LOGGING').contains_1(JR.c('org::allbinary::log::LOGGING').jsget_MENUEVENT)) {
                 $!jf_guiLog.put_4($!jf_commonStrings.jf_EXCEPTION, self, $!jf_commonStrings.jf_SAVE, $e);
             }
                 } else {
-                    JR.throw($jcaughtN92328);
+                    JR.throw($jcaughtN92314);
                 }
             } }
         }
@@ -556,14 +556,14 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             $animationThread.start_0();
             self.updateSelectedWorkArea_0();
             CATCH { default {
-                my $jcaughtN93369 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN93369, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN93369;
+                my $jcaughtN93355 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN93355, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN93355;
             if (JR.c('org::allbinary::log::LOGGING').contains_1(JR.c('org::allbinary::log::LOGGING').jsget_GRAPHICSCREATION)) {
                 $!jf_guiLog.put_4($!jf_commonStrings.jf_EXCEPTION, self, 'addNewCanvas', $e);
             }
                 } else {
-                    JR.throw($jcaughtN93369);
+                    JR.throw($jcaughtN93355);
                 }
             } }
         }
@@ -582,13 +582,13 @@ class org::allbinary::graphics::j2me::MyFrame is javax::swing::JFrame does org::
             JR.c('org::allbinary::logic::math::SmallIntegerSingletonFactory').getInstance_0().init_0();
             JR.c('org::allbinary::graphics::j2me::MyFrame').new.jinit_MyFrame_0().show_0();
             CATCH { default {
-                my $jcaughtN94022 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN94022, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN94022;
+                my $jcaughtN94008 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN94008, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN94008;
             my $logUtil = JR.c('org::allbinary::logic::communication::log::LogUtil').getInstance_0();
             $logUtil.put_4(JR.c('org::allbinary::string::CommonStrings').getInstance_0().jf_EXCEPTION, Any, 'main', $e);
                 } else {
-                    JR.throw($jcaughtN94022);
+                    JR.throw($jcaughtN94008);
                 }
             } }
         }

@@ -167,11 +167,11 @@ class org::allbinary::logic::string::regex::replace::Replace is java::lang::Obje
             $testString = $replaceCat.all_1($testString);
             JR.c('java::lang::System').jsget_out.println_1((JR.s('New String: ') ~ JR.s($testString)));
             CATCH { default {
-                my $jcaughtN73801 = JR.caught($_);
-                if (JR.instanceOf($jcaughtN73801, JR.c('java::lang::Exception'))) {
-                    my $e = $jcaughtN73801;
+                my $jcaughtN73787 = JR.caught($_);
+                if (JR.instanceOf($jcaughtN73787, JR.c('java::lang::Exception'))) {
+                    my $e = $jcaughtN73787;
                 } else {
-                    JR.throw($jcaughtN73801);
+                    JR.throw($jcaughtN73787);
                 }
             } }
         }

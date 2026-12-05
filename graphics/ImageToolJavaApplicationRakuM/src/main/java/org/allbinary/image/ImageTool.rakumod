@@ -57,12 +57,12 @@ class org::allbinary::image::ImageTool_ImageTool_Anon_main_1 is org::allbinary::
                 $logUtil.putF_3($commonStrings.jf_START, self, $commonStrings.jf_RUN);
                 JR.c('org::allbinary::image::gui::ImageToolJFrame').new.jinit_ImageToolJFrame_0().setVisible_1(True);
                 CATCH { default {
-                    my $jcaughtN68209 = JR.caught($_);
-                    if (JR.instanceOf($jcaughtN68209, JR.c('java::lang::Exception'))) {
-                        my $e = $jcaughtN68209;
+                    my $jcaughtN68195 = JR.caught($_);
+                    if (JR.instanceOf($jcaughtN68195, JR.c('java::lang::Exception'))) {
+                        my $e = $jcaughtN68195;
                 $logUtil.put_4($commonStrings.jf_EXCEPTION, self, $commonStrings.jf_RUN, $e);
                     } else {
-                        JR.throw($jcaughtN68209);
+                        JR.throw($jcaughtN68195);
                     }
                 } }
             }

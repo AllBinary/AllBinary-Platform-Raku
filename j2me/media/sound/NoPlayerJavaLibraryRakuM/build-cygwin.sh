@@ -70,8 +70,18 @@ copy_modules "$dependency_lib_dir" "$check_dir/lib"
 copy_modules "$lib_dir" "$check_dir/lib"
 copy_modules "$lib_dir" "$check_dir/project"
 
-"$raku" -I"$(cygpath -m "$check_dir/lib")" "$(cygpath -m "$jcheck")" "$(cygpath -m "$check_dir/lib")" "$(cygpath -m "$check_dir/project")" < /dev/null
+# MoarVM 2022.07 JIT segfaults (exit 139, no message) on libraries of more than a few hundred compunits
+export MVM_JIT_DISABLE=1
+
+output="$check_dir/jcheck.out"
+# jcheck compiles every compunit in its own process (a repository without precompilation)
+"$raku" "$(cygpath -m "$jcheck")" "$(cygpath -m "$check_dir/lib")" "$(cygpath -m "$check_dir/project")" < /dev/null > "$output" 2>&1
 status=$?
+cat "$output"
+if [ "$status" -eq 0 ] && ! grep -q '^Raku static initializers run: ' "$output"; then
+    echo "Raku build failure: jcheck ended without the static initializer count line" >&2
+    status=1
+fi
 
 echo "Raku compunits checked: $project_count"
 if [ "$status" -ne 0 ]; then
